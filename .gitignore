@@ -1,0 +1,7 @@
+# saídas do build (regeneradas pelo build.sh)
+out/
+native-build/
+*.apk
+*.apk.idsig
+__pycache__/
+*.pyc

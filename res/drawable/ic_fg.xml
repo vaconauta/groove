@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Disco de vinil âmbar com sulcos; no selo, um equalizador (5 barras) que também lembra uma onda.
+  Zona segura do ícone adaptativo: círculo de 66dp no centro (21..87).
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- brilho atrás do disco -->
+    <path android:pathData="M54,54m-36,0a36,36 0,1 1,72 0a36,36 0,1 1,-72 0">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="54" android:centerY="54" android:gradientRadius="36"
+                android:startColor="#55F0A23B" android:endColor="#00F0A23B" />
+        </aapt:attr>
+    </path>
+    <!-- disco -->
+    <path android:pathData="M54,54m-31,0a31,31 0,1 1,62 0a31,31 0,1 1,-62 0">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="30" android:startY="25" android:endX="80" android:endY="85"
+                android:startColor="#FFFFC266" android:endColor="#FFD9731F" />
+        </aapt:attr>
+    </path>
+    <!-- sulcos -->
+    <path android:strokeColor="#40000000" android:strokeWidth="0.9"
+        android:pathData="M54,54m-27,0a27,27 0,1 1,54 0a27,27 0,1 1,-54 0" />
+    <path android:strokeColor="#33000000" android:strokeWidth="0.8"
+        android:pathData="M54,54m-23.5,0a23.5,23.5 0,1 1,47 0a23.5,23.5 0,1 1,-47 0" />
+    <path android:strokeColor="#2A000000" android:strokeWidth="0.7"
+        android:pathData="M54,54m-20,0a20,20 0,1 1,40 0a20,20 0,1 1,-40 0" />
+    <!-- reflexo do vinil -->
+    <path android:fillColor="#33FFFFFF"
+        android:pathData="M33,38 A31,31 0 0 1 58,23.3 L56,30 A25,25 0 0 0 38,41 Z" />
+    <!-- selo -->
+    <path android:fillColor="#FF1C140E" android:pathData="M54,54m-15,0a15,15 0,1 1,30 0a15,15 0,1 1,-30 0" />
+    <!-- equalizador -->
+    <path android:fillColor="#FFF0A23B" android:pathData="M44.5,52.5h2.6v6h-2.6z" />
+    <path android:fillColor="#FFF0A23B" android:pathData="M48.8,47.5h2.6v16h-2.6z" />
+    <path android:fillColor="#FFF6ECDD" android:pathData="M53.1,44h2.6v23h-2.6z" />
+    <path android:fillColor="#FFF0A23B" android:pathData="M57.4,48.5h2.6v14h-2.6z" />
+    <path android:fillColor="#FFE4683C" android:pathData="M61.7,51.5h2.6v8h-2.6z" />
+</vector>
